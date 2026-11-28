@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-when-facts-change-which-decisions-break-dependency-aware-context-graphs-for-agen-7abbbc62f1.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "9b7460d85a665223e737140f921a156c1cb8c5df2cb657a02fbec242a25eff0e",
+  "variants": {
+    "list": {
+      "file": "news-when-facts-change-which-decisions-break-dependency-aware-context-graphs-for-agen-7abbbc62f1-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "e223e029f49103fa1006f5771ac949d493631677e2b2afdfbd2f08eaf6946133"
+    },
+    "thumb": {
+      "file": "news-when-facts-change-which-decisions-break-dependency-aware-context-graphs-for-agen-7abbbc62f1-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "bb2f2833f798c2e7e7338e9c012c440d6393f4e1952e842bf50ce2130ac7f9e2"
+    },
+    "social": {
+      "file": "news-when-facts-change-which-decisions-break-dependency-aware-context-graphs-for-agen-7abbbc62f1-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "8e60e633447cdd8d3e6ef56d5807870a15544e8d882da6ce793c797e1f301ae4"
+    }
+  },
+  "edits": {
+    "source_sha256": "a396d8be90110dd4300835352efb40df84f110489cd5a6368dbfe4068241f21d",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "An arXiv paper reports that trace-derived dependency graphs can reduce review and estimated costs, while missing dependencies or context can leave repaired plans incorrect.",
+    "zh": "一篇 arXiv 论文称，从读取轨迹提取的依赖图可以减少待检查的决策和估算成本，但依赖关系或上下文缺失可能导致修复后的计划不正确。"
+  },
+  "caption": {
+    "en": "An arXiv paper reports that trace-derived dependency graphs can reduce review and estimated costs, while missing dependencies or context can leave repaired plans incorrect.",
+    "zh": "一篇 arXiv 论文称，从读取轨迹提取的依赖图可以减少待检查的决策和估算成本，但依赖关系或上下文缺失可能导致修复后的计划不正确。"
+  },
+  "credit": "Paul Deepakraj Retinraj",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_url": "https://arxiv.org/abs/2611.19859",
+  "retrieved": "2026-11-28"
+}
