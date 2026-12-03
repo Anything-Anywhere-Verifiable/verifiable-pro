@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-secure-supply-chain-thinking-for-agentic-cyber-physical-systems-df58b381c0.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "a7951958c6e145aab05f66c2789a7865e46c6559ad53fef0a017e2a994340dcb",
+  "variants": {
+    "list": {
+      "file": "news-secure-supply-chain-thinking-for-agentic-cyber-physical-systems-df58b381c0-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "0729141daaa19a1b2b0078f3b7c73b254fbf25907c9678aa9b50621e649e7a14"
+    },
+    "thumb": {
+      "file": "news-secure-supply-chain-thinking-for-agentic-cyber-physical-systems-df58b381c0-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "937306bc8ff516597f34cee05988f23c61f5ea2a3cea40e0ab889ff13050efca"
+    },
+    "social": {
+      "file": "news-secure-supply-chain-thinking-for-agentic-cyber-physical-systems-df58b381c0-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "0eaa414755f2ccd2d3e7e7dd6594b03eccd538d8e4f1ad55cce0c254bdceb754"
+    }
+  },
+  "edits": {
+    "source_sha256": "cdc3c6e9aed4ead0a6127c17c8e57e7345375d4eabc828de07feccead4d569e4",
+    "source_size": [2000, 1815],
+    "crop": [0, 240, 2000, 1334],
+    "social_crop": [0, 382, 2000, 1050],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "The research proposes common checks for artifacts, authority and meaning across supply chains. Its evidence is limited to finite models, constructed examples and counterfactual incident assessments.",
+    "zh": "该研究提出跨供应链检查制品、授权和语义的统一模型。现有证据限于有限模型、构造示例和对事件的反事实评估。"
+  },
+  "caption": {
+    "en": "The research proposes common checks for artifacts, authority and meaning across supply chains. Its evidence is limited to finite models, constructed examples and counterfactual incident assessments.",
+    "zh": "该研究提出跨供应链检查制品、授权和语义的统一模型。现有证据限于有限模型、构造示例和对事件的反事实评估。"
+  },
+  "credit": "spherity.github.io",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html",
+  "retrieved": "2026-12-03"
+}
