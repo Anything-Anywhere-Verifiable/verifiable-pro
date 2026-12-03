@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-pipette-prompt-injection-purple-teaming-for-robust-llm-agents-4bf426b59f.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "e923c5195ab83e9a46850c6a350e5d64fd84e802c81dc1ff13f9253a7d5a024f",
+  "variants": {
+    "list": {
+      "file": "news-pipette-prompt-injection-purple-teaming-for-robust-llm-agents-4bf426b59f-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "92621153d5fe84b303070bc65d0c965c62dd02a09f1a7be236632ee4251fc16f"
+    },
+    "thumb": {
+      "file": "news-pipette-prompt-injection-purple-teaming-for-robust-llm-agents-4bf426b59f-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "0ed202e3d58f091e50a49f8780fc47688f32bd68f32d990f78883c5afd1c8d42"
+    },
+    "social": {
+      "file": "news-pipette-prompt-injection-purple-teaming-for-robust-llm-agents-4bf426b59f-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "6fdd07dc4557287763e467ee9fb399241e2fd6c568097d9acdb3e870110afa13"
+    }
+  },
+  "edits": {
+    "source_sha256": "24e9a0340c5d2c46a3bc0823409525779505ff69a18a4406363571384114d50f",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "The researchers say their framework turns a wider range of attacks into training data for more robust agents. The saved source provides an abstract, not the evaluation details needed to independently assess the results.",
+    "zh": "研究人员称，他们的框架将更多样的攻击转化为训练数据，以提高智能体的鲁棒性。保存的来源仅提供摘要，无法据此独立评估实验细节。"
+  },
+  "caption": {
+    "en": "The researchers say their framework turns a wider range of attacks into training data for more robust agents. The saved source provides an abstract, not the evaluation details needed to independently assess the results.",
+    "zh": "研究人员称，他们的框架将更多样的攻击转化为训练数据，以提高智能体的鲁棒性。保存的来源仅提供摘要，无法据此独立评估实验细节。"
+  },
+  "credit": "Lipeng He, Yihan Wang, Jiawen Zhang, N. Asokan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2611.24362",
+  "retrieved": "2026-12-01"
+}
