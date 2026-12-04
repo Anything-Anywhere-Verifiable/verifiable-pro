@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-sudobench-a-contextual-authorization-benchmark-for-llm-agents-2433f000b1.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "0639fa81911fb498b037ee05b1034256927d37665e903b9e335df4b8f1b91939",
+  "variants": {
+    "list": {
+      "file": "news-sudobench-a-contextual-authorization-benchmark-for-llm-agents-2433f000b1-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "dd6ae09a8b206053aa01a7d25e9c8236fb66e2ac419d7e7107cb72578a675fe3"
+    },
+    "thumb": {
+      "file": "news-sudobench-a-contextual-authorization-benchmark-for-llm-agents-2433f000b1-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "4e00efac94cc1b8ac54555587982e685d8db901b82971ad432c481522319c653"
+    },
+    "social": {
+      "file": "news-sudobench-a-contextual-authorization-benchmark-for-llm-agents-2433f000b1-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "54ffca961cc5264a49b8b89a82605e8965c3cc94b13705a743f3d4f455e018f9"
+    }
+  },
+  "edits": {
+    "source_sha256": "a26c7d44d0c4ff7fe4fc67e41b27001aa44566027fda0b387a9dc6674d24cb12",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "The benchmark tests whether agents distinguish permitted requests from identical requests made in a different authorization context. Its authors report failures both to refuse and to act.",
+    "zh": "这一基准测试考察智能体能否在授权上下文不同时，对相同请求作出不同判断。作者报告称，模型既会错误执行，也会错误拒绝。"
+  },
+  "caption": {
+    "en": "The benchmark tests whether agents distinguish permitted requests from identical requests made in a different authorization context. Its authors report failures both to refuse and to act.",
+    "zh": "这一基准测试考察智能体能否在授权上下文不同时，对相同请求作出不同判断。作者报告称，模型既会错误执行，也会错误拒绝。"
+  },
+  "credit": "Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2611.35886",
+  "retrieved": "2026-12-03"
+}
