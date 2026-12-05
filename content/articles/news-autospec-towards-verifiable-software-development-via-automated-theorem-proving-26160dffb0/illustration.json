@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-autospec-towards-verifiable-software-development-via-automated-theorem-proving-26160dffb0.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "814b7dcc69e425f29e878bb55546ca4265339ce0e6df0c5118017de2e704b88f",
+  "variants": {
+    "list": {
+      "file": "news-autospec-towards-verifiable-software-development-via-automated-theorem-proving-26160dffb0-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "02bfc90847602d137f560dbcaaedf9c8bb2193de6ab4a89cbd064f9e58d6d7de"
+    },
+    "thumb": {
+      "file": "news-autospec-towards-verifiable-software-development-via-automated-theorem-proving-26160dffb0-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "d4d46a61f373e2f7d437a570afddcb699e31b813b03f0594157b6601b433f98d"
+    },
+    "social": {
+      "file": "news-autospec-towards-verifiable-software-development-via-automated-theorem-proving-26160dffb0-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "6da98e79e4f1d21794647988820f70199a1e6942facd72b36036bdd0dd6c9e51"
+    }
+  },
+  "edits": {
+    "source_sha256": "23ee7ccb02bdf3d9ae039266217b548c20102b69cc2e7af0be07922ca633969f",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "A research abstract describes a toolchain and benchmark for having coding agents prove mathematical specifications of existing programs. The saved abstract does not establish how the system performs in practice.",
+    "zh": "一篇研究论文的摘要介绍了一个工具链和基准，用于让编程智能体对现有程序的数学规格进行数学证明。保存的摘要无法确立该系统在实践中的表现。"
+  },
+  "caption": {
+    "en": "A research abstract describes a toolchain and benchmark for having coding agents prove mathematical specifications of existing programs. The saved abstract does not establish how the system performs in practice.",
+    "zh": "一篇研究论文的摘要介绍了一个工具链和基准，用于让编程智能体对现有程序的数学规格进行数学证明。保存的摘要无法确立该系统在实践中的表现。"
+  },
+  "credit": "Guchan Li, Hongning Wang",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2611.37395",
+  "retrieved": "2026-12-05"
+}
