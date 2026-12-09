@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-tagout-safely-restricting-agent-tools-without-over-refusal-or-false-promises-8ac2b1c206.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "d464d8a08c4607ac71cf2e8a5d2a9cf12f0605324316b4c125581898511c6e7c",
+  "variants": {
+    "list": {
+      "file": "news-tagout-safely-restricting-agent-tools-without-over-refusal-or-false-promises-8ac2b1c206-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "d3bd69ebb79f8b17d049c5a0a3800445c8c03432f9898f7949e9902acbabd28d"
+    },
+    "thumb": {
+      "file": "news-tagout-safely-restricting-agent-tools-without-over-refusal-or-false-promises-8ac2b1c206-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "6f1615d304c18084415f1190744e9e4e31f5be2bd6a723fad780f4eaa10424e2"
+    },
+    "social": {
+      "file": "news-tagout-safely-restricting-agent-tools-without-over-refusal-or-false-promises-8ac2b1c206-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "5654c748c9d84aa1e70f27a5271d44cce3fcdaf7bae6829c5aa68fd446c8f4b8"
+    }
+  },
+  "edits": {
+    "source_sha256": "dc2b0a59f87528f1ad37fd6205bf151fb5cc8e80e28b3e7ceeecc95d677d37a8",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "A paper describes a way to enforce an allowed-tool list while telling an agent which tools are unavailable. Its reported results come from three agent domains.",
+    "zh": "一篇论文提出在执行工具允许列表的同时，告知智能体哪些工具不可用。论文报告的结果来自三个智能体领域。"
+  },
+  "caption": {
+    "en": "A paper describes a way to enforce an allowed-tool list while telling an agent which tools are unavailable. Its reported results come from three agent domains.",
+    "zh": "一篇论文提出在执行工具允许列表的同时，告知智能体哪些工具不可用。论文报告的结果来自三个智能体领域。"
+  },
+  "credit": "Sudhanshu Jaiswal",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2612.04470",
+  "retrieved": "2026-12-09"
+}
