@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-safe-continuation-in-llm-agents-runtime-and-tool-contract-boundaries-970869b0a3.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "56327618d41f3baa473d7b7b5d2d8867892a30cc178564efb75946e55c64a4a2",
+  "variants": {
+    "list": {
+      "file": "news-safe-continuation-in-llm-agents-runtime-and-tool-contract-boundaries-970869b0a3-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "4c982bd89cb4356424c353698b4dab83e65702cf21e645f042f31485ed7e55a5"
+    },
+    "thumb": {
+      "file": "news-safe-continuation-in-llm-agents-runtime-and-tool-contract-boundaries-970869b0a3-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "70b72d2b4fc2b2736fb25511c7261fbd707eb46883255a2bfe0653ba1ae2056a"
+    },
+    "social": {
+      "file": "news-safe-continuation-in-llm-agents-runtime-and-tool-contract-boundaries-970869b0a3-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "ad3f1d7c69a2ac387040c092027cfc9d8537f5ae9453c3e139e616c3e28d10ca"
+    }
+  },
+  "edits": {
+    "source_sha256": "f9a358f0fa1d833a7bcf3bc23fe52de593415d2555668424eb03597b4c81a0de",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "A paper argues that an agent may lack the information needed to resume safely after an uncertain tool operation. Its abstract reports results from controlled interface interventions.",
+    "zh": "一篇论文指出，工具操作的结果不确定时，智能体可能缺少安全恢复执行所需的信息。论文摘要报告了对接口进行受控干预的结果。"
+  },
+  "caption": {
+    "en": "A paper argues that an agent may lack the information needed to resume safely after an uncertain tool operation. Its abstract reports results from controlled interface interventions.",
+    "zh": "一篇论文指出，工具操作的结果不确定时，智能体可能缺少安全恢复执行所需的信息。论文摘要报告了对接口进行受控干预的结果。"
+  },
+  "credit": "Zihao Wang",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2612.02524",
+  "retrieved": "2026-12-09"
+}
