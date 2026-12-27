@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-improving-attacks-on-agents-with-adversarial-decision-support-231ca29589.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "a16bf25f5d1d449601a5715ea9aa28c6c05f932a1800b1b95cf299f8d3c4bcae",
+  "variants": {
+    "list": {
+      "file": "news-improving-attacks-on-agents-with-adversarial-decision-support-231ca29589-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "7997d6c65d83201e9f833c4cbfe3599013689e3ae47928779158af76e7561f18"
+    },
+    "thumb": {
+      "file": "news-improving-attacks-on-agents-with-adversarial-decision-support-231ca29589-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "2b0e890f8c9c6193e1db6bf274bb0c54046cc8f72be1520db00806ed7af271c9"
+    },
+    "social": {
+      "file": "news-improving-attacks-on-agents-with-adversarial-decision-support-231ca29589-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "a08a92c305437a842ab50c10b02cdd1740bf7c8519f4a0abcf8f8bcc0155ebe5"
+    }
+  },
+  "edits": {
+    "source_sha256": "d52139a1a6e5411f975717d9e0fa88ea3854db93bc5d28b934268a16c933b65e",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "A preprint describes a framework for constructing prompt injections and reports benchmark gains. Its abstract does not establish whether any particular deployment was exposed.",
+    "zh": "一篇预印本介绍了构造提示注入的框架，并报告了基准测试中的提升。摘要无法说明某个具体部署是否曾暴露于相关攻击。"
+  },
+  "caption": {
+    "en": "A preprint describes a framework for constructing prompt injections and reports benchmark gains. Its abstract does not establish whether any particular deployment was exposed.",
+    "zh": "一篇预印本介绍了构造提示注入的框架，并报告了基准测试中的提升。摘要无法说明某个具体部署是否曾暴露于相关攻击。"
+  },
+  "credit": "Roman Belaire, Ramayya Krishnan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2612.40277",
+  "retrieved": "2026-12-26"
+}
