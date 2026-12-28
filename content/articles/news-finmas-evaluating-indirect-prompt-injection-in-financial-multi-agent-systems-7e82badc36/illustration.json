@@ -1,0 +1,47 @@
+{
+  "kind": "photo",
+  "file": "news-finmas-evaluating-indirect-prompt-injection-in-financial-multi-agent-systems-7e82badc36.webp",
+  "width": 1600,
+  "height": 1067,
+  "sha256": "218cb8c142784eedbd26e1c23f3169b4cc34679226d9141855bb264b1f8774e7",
+  "variants": {
+    "list": {
+      "file": "news-finmas-evaluating-indirect-prompt-injection-in-financial-multi-agent-systems-7e82badc36-800.webp",
+      "width": 800,
+      "height": 533,
+      "sha256": "7428c213250b4a4c484bbebf1c43a9a37336a0b4e221ec87407a06681e4291c4"
+    },
+    "thumb": {
+      "file": "news-finmas-evaluating-indirect-prompt-injection-in-financial-multi-agent-systems-7e82badc36-400.webp",
+      "width": 400,
+      "height": 267,
+      "sha256": "ecbbc385aa81bf3c509b5139b2badd3ff6e40bbc6710f2444e20dbd57a6fe135"
+    },
+    "social": {
+      "file": "news-finmas-evaluating-indirect-prompt-injection-in-financial-multi-agent-systems-7e82badc36-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "sha256": "d4cb531f824580a2fe0f757ac1c48c0dec7fea3f91a9c3bb59441dd42202a7f4"
+    }
+  },
+  "edits": {
+    "source_sha256": "7449024ce7a35a786033867617dc7d45cdfcf35fa9174eb51e0997b3efb56b4b",
+    "source_size": [1600, 1067],
+    "crop": [0, 0, 1600, 1067],
+    "social_crop": [0, 114, 1600, 840],
+    "grade": "soft-1"
+  },
+  "alt": {
+    "en": "The benchmark's authors say delegation can change both the reach and the effectiveness of hidden instructions. Their findings point to the need to evaluate the configured system.",
+    "zh": "基准测试的作者称，任务委派会改变隐藏指令的传播范围和影响。研究结果表明，评估需要针对实际配置的系统进行。"
+  },
+  "caption": {
+    "en": "The benchmark's authors say delegation can change both the reach and the effectiveness of hidden instructions. Their findings point to the need to evaluate the configured system.",
+    "zh": "基准测试的作者称，任务委派会改变隐藏指令的传播范围和影响。研究结果表明，评估需要针对实际配置的系统进行。"
+  },
+  "credit": "Shuquan Wang, Erfan Pirmorad, Jack Ji",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/abs/2612.35728",
+  "retrieved": "2026-12-28"
+}
